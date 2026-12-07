@@ -10,5 +10,11 @@
     "gomodUpdateImportPaths"
   ],
   "automerge": true,
-  "platformAutomerge": true
+  "platformAutomerge": true,
+  "packageRules": [
+    {
+      "matchPackageNames": ["github.com/coredns/caddy"],
+      "allowedVersions": "<2"
+    }
+  ]
 }
