@@ -10,5 +10,12 @@
     "gomodUpdateImportPaths"
   ],
   "automerge": true,
-  "platformAutomerge": true
+  "platformAutomerge": true,
+  "packageRules": [
+    {
+      "description": "Plugin still imports github.com/coredns/caddy v1; skip v2 until migrated",
+      "matchPackageNames": ["github.com/coredns/caddy", "github.com/coredns/caddy/v2"],
+      "allowedVersions": "<2.0.0"
+    }
+  ]
 }
